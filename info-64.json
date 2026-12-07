@@ -1,12 +1,12 @@
 {
-  "version_id": 500,
-  "version_name": "11.7.5",
-  "date": "2026-12-01",
-  "urlZip": "https://www.dropbox.com/scl/fi/2tojm67yis1xw39h5nz9z/stm-11.7.5-pda-arm64.zip?rlkey=9b23rmncy2o6p63d8zswk571h&st=a94nlrt9&dl=1",
+  "version_id": 510,
+  "version_name": "11.8.5",
+  "date": "2026-12-08",
+  "urlZip": "https://www.dropbox.com/scl/fi/0lcabd8q6cxetepd76cnm/stm-11.8.5-pda-arm64.zip?rlkey=80dd97orjv6hqrhntaumd9c4f&st=3gtegl45&dl=1",
   "update_size_title": "(streamix.zip ~ 165 MB)",
   "update_size_apk": 300, 
   "need_space": 780,
-  "err_prev_ver": 500,
+  "err_prev_ver": 510,
   "err_prev_msg2": "В YouTube возможны сбои, подробности в Telegram.",
   "err_prev_msg": "Возможны сбои, обновите приложение.",
   "err_prev_msg1": "В бесплатной версии возмжны сбои при показе рекламы, подробности в Telegram."
