@@ -1,12 +1,12 @@
 {
-  "version_id": 510,
-  "version_name": "11.8.5",
-  "date": "2026-12-08",
-  "urlZip": "https://www.dropbox.com/scl/fi/3go8peaevei4aggbfu3jk/streamix-11.8.5-pda-armv7.zip?rlkey=3fhhb64dv45ji7uzxtnb5tlh0&st=qkg837d9&dl=1",
+  "version_id": 520,
+  "version_name": "11.9.5",
+  "date": "2026-12-12",
+  "urlZip": "https://www.dropbox.com/scl/fi/kyorz92wmufot6k1ba217/stm-11.9.5-pda-armv7.zip?rlkey=jkbtr853d1g6cw0dtzwlx3rbr&st=ydnorq0z&dl=1",
   "update_size_title": "(streamix.zip ~ 161 MB)",
   "update_size_apk": 250, 
   "need_space": 780,
-  "err_prev_ver": 510,
+  "err_prev_ver": 520,
   "err_prev_msg2": "В YouTube возможны сбои, подробности в Telegram.",
   "err_prev_msg": "Возможны сбои, обновите приложение.",
   "err_prev_msg1": "В бесплатной версии возмжны сбои при показе рекламы, подробности в Telegram."
